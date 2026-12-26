@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study Alarm",
+  "description": "Automated daily student routine manager with exact Android notifications, Nepali voice announcements, singing alarms, subject study timers, and sleep tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
